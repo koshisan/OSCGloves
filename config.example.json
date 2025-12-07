@@ -1,0 +1,7 @@
+{
+    "app_id": "",
+    "api_key": "",
+    "app_name": "OSCGloves",
+    "osc_port": 9000,
+    "auto_start": false
+}
